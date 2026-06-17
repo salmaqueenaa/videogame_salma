@@ -1,13 +1,9 @@
-window.onload = function () {
+document.addEventListener("DOMContentLoaded",function(){
 
-    const tableauObjects =
-    document.querySelectorAll(".tableauViz");
 
-    tableauObjects.forEach(function(viz){
+console.log(
+"Video Game Analytics Website Ready"
+);
 
-        viz.style.width = "100%";
-        viz.style.height = "1100px";
 
-    });
-
-};
+});
