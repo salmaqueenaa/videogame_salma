@@ -572,3 +572,49 @@ footer h3{
     border:0;
     box-shadow:0 10px 30px rgba(0,0,0,.4);
 }
+
+/* Complication details styling */
+.complication-details{
+    margin:20px 0 30px 0;
+    padding:20px;
+    background:transparent;
+    color:#d1d5db;
+}
+
+.complication-details h3{
+    color:#8b5cf6;
+    margin-bottom:12px;
+}
+
+.complication-details ul{
+    list-style:disc inside;
+    line-height:1.8;
+    margin-bottom:12px;
+}
+
+.complication-details li{
+    margin:8px 0;
+}
+
+/* Resolution details styling */
+.resolution-details{
+    margin:20px 0 30px 0;
+    padding:20px;
+    background:transparent;
+    color:#d1d5db;
+}
+
+.resolution-details h3{
+    color:#8b5cf6;
+    margin-bottom:12px;
+}
+
+.resolution-details ul{
+    list-style:disc inside;
+    line-height:1.8;
+    margin-bottom:12px;
+}
+
+.resolution-details li{
+    margin:8px 0;
+}
