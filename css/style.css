@@ -546,3 +546,29 @@ footer h3{
 
 
 }
+
+/* Full dashboard (use for embedded Tableau) */
+.dashboard-box.full-dashboard{
+    padding:0;
+    border:0;
+    background:transparent;
+    height:auto; /* allow content to define height */
+}
+
+.tableau-embed{ 
+    position:relative;
+    width:100%;
+    /* maintain a 16:9 aspect ratio by default */
+    padding-top:56.25%;
+}
+
+.tableau-embed iframe{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border-radius:20px;
+    border:0;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
